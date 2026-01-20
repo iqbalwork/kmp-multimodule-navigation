@@ -28,4 +28,6 @@ dependencyResolutionManagement {
     }
 }
 
+include(":feature:payment")
 include(":composeApp")
+include(":feature:reservation")
